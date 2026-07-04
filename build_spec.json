@@ -1,0 +1,27 @@
+{
+  "name": "Fuel Food Truck",
+  "slug": "fuel-food-truck",
+  "category": "restaurant",
+  "presence_type": "fb_only",
+  "pitch_type": "site",
+  "phone": "+962 7 9262 0002",
+  "whatsapp": "962792620002",
+  "whatsapp_link": "https://wa.me/962792620002",
+  "address": "WVPF+66, Amman, Jordan",
+  "hours": "Monday: 7:00 AM – 1:00 AM | Tuesday: 7:00 AM – 1:00 AM | Wednesday: 7:00 AM – 1:00 AM | Thursday: 7:00 AM – 2:00 AM | Friday: 9:00 AM – 2:00 AM | Saturday: 7:00 AM – 1:00 AM | Sunday: 7:00 AM – 1:00 AM",
+  "maps_url": "https://maps.google.com/?cid=2260778059178985342&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "map_embed": "https://maps.google.com/maps?q=31.935542599999998,35.8730885&z=17&hl=ar&output=embed",
+  "lat": "31.935542599999998",
+  "lng": "35.8730885",
+  "scout_notes": "rating 4.4; 5 photos; via Places 2026-07-04",
+  "assets": [
+    "photo-1.jpg",
+    "photo-2.jpg",
+    "photo-3.jpg",
+    "photo-4.jpg",
+    "photo-5.jpg"
+  ],
+  "repo": "demo-fuel-food-truck",
+  "demo_url": "https://aro-software.github.io/demo-fuel-food-truck/",
+  "footer": "Demo by ARO Solutions"
+}
